@@ -1,0 +1,4 @@
+# Values for the local workerd runtime. Use a test-capable sending setup.
+TURNSTILE_SECRET_KEY=
+RESEND_API_KEY=
+LEAD_FROM=
